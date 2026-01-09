@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Luna.Hub — Mock</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg1: #0b0712;
+    --bg2: #2e1840;
+    --accent: #9b6bff;
+    --accent-2: #6f3bff;
+    --card-bg: rgba(255,255,255,0.02);
+    --card-border: rgba(155,107,255,0.12);
+    --muted: rgba(255,255,255,0.6);
+  }
+
+  /* Safe area for notches */
+  body{
+    margin:0;
+    font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    color: #fff;
+    background:
+      radial-gradient(1200px 600px at 10% 10%, rgba(155,107,255,0.06), transparent 8%),
+      radial-gradient(1000px 600px at 90% 90%, rgba(111,59,255,0.06), transparent 10%),
+      linear-gradient(180deg,var(--bg1),var(--bg2));
+    min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+    padding: env(safe-area-inset-top) 16px env(safe-area-inset-bottom);
+    box-sizing:border-box;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .container{
+    width:100%;
+    max-width:480px;
+    padding:24px 16px;
+    box-sizing:border-box;
+  }
+
+  header{
+    margin-top:8px;
+    text-align:left;
+    padding: 8px 0 24px;
+  }
+
+  .title{
+    font-size:40px;
+    font-weight:700;
+    line-height:1;
+    letter-spacing:-0.02em;
+    margin:0 0 6px;
+  }
+  .title .accent{ color: var(--accent); }
+
+  .subtitle{
+    color: var(--muted);
+    font-weight:400;
+    margin:0;
+  }
+
+  /* Cards */
+  .cards{
+    margin-top:20px;
+    display:grid;
+    gap:18px;
+  }
+
+  .card{
+    background: linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));
+    border-radius: 18px;
+    padding: 26px 20px;
+    border: 1px solid var(--card-border);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+    backdrop-filter: blur(8px);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+  }
+
+  .card .icon{
+    width:56px;
+    height:56px;
+    border-radius: 50%;
+    background: linear-gradient(180deg, rgba(155,107,255,0.18), rgba(111,59,255,0.12));
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:14px;
+    color:var(--accent);
+    font-size:26px;
+  }
+
+  .card h3{
+    margin:0;
+    font-size:18px;
+    font-weight:600;
+  }
+
+  .card p{
+    margin:8px 0 0;
+    color: var(--muted);
+    font-size:14px;
+    line-height:1.4;
+  }
+
+  /* Bottom bar */
+  .bottom-bar{
+    position:fixed;
+    left:0;
+    right:0;
+    bottom: env(safe-area-inset-bottom);
+    display:flex;
+    justify-content:center;
+    padding:16px;
+    pointer-events:none;
+  }
+
+  .nav-pill{
+    pointer-events:auto;
+    max-width:640px;
+    width:calc(100% - 40px);
+    background: linear-gradient(90deg, var(--accent-2), var(--accent));
+    color:#fff;
+    border-radius:40px;
+    padding:12px 18px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    justify-content:center;
+    box-shadow: 0 10px 30px rgba(107,48,255,0.25);
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .nav-left{
+    position:absolute;
+    left:12px;
+    top:50%;
+    transform:translateY(-50%);
+    background: transparent;
+    border:none;
+    color: rgba(255,255,255,0.95);
+    font-weight:600;
+  }
+
+  @media(min-width:720px){
+    .title{ font-size:48px; }
+    .card{ padding:28px; }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 class="title">Luna.<span class="accent">Hub</span></h1>
+      <p class="subtitle">Sua central de customização para Minecraft.</p>
+    </header>
+
+    <main class="cards">
+      <article class="card">
+        <div class="icon">🎨</div>
+        <h3>Texture Hub</h3>
+        <p>Navegue em uma biblioteca de texturas totalmente grátis para mudar aparência do seu jogo.</p>
+      </article>
+
+      <article class="card">
+        <div class="icon">✨</div>
+        <h3>Totem Creator</h3>
+        <p>Crie totems animados personalizados a partir de qualquer GIF em poucos segundos.</p>
+      </article>
+
+      <article class="card">
+        <div class="icon">⚙️</div>
+        <h3>Em Breve</h3>
+        <p>Novas ferramentas estão a caminho.</p>
+      </article>
+    </main>
+  </div>
+
+  <div class="bottom-bar" aria-hidden="true">
+    <div class="nav-pill">
+      <button class="nav-left">←</button>
+      <div>orod0.github.io</div>
+    </div>
+  </div>
+</body>
+</html>
